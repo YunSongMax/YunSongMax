@@ -1,0 +1,48 @@
+<div align="center">
+  <a href="https://quickrouter.ai/en">
+    <img src="assets/brand-header.svg" alt="QuickRouter.AI" width="820" />
+  </a>
+  <h3>Unified AI Model API Gateway & Multimodal Creation Platform</h3>
+  <p><a href="README_CN.md">中文</a> | <strong>English</strong> | <a href="README_JA.md">日本語</a> | <a href="README_KO.md">한국어</a> | <a href="README_ES.md">Español</a> | <a href="README_RU.md">Русский</a> | <a href="README_VI.md">Tiếng Việt</a></p>
+</div>
+
+## Online Experience
+
+All 280+ AI model APIs and 1,200+ interactive creation templates can be used online without deployment on the QuickRouter.AI platform: <a href="https://quickrouter.ai/en">Website</a> · <a href="https://studio.quickrouter.ai/templates">Studio Templates</a> · <a href="https://quickrouter.ai/en/leaderboard">AI Model Leaderboard</a> · <a href="https://quickrouter.ai/en/pricing">Live Pricing</a>.
+
+We recommend experiencing the online workspace or claiming a free starter trial API key first, then picking any open-source project below for secondary development or private integration.
+
+## Skill
+
+Make it effortless for Claude Code, Codex CLI, Cursor & Antigravity to call 280+ models and 4K media APIs.
+
+| # | Name | Description | Online | Repo / Download | Stars |
+| :-: | --- | --- | :-: | :-: | :-: |
+| 1 | **QuickRouter CLI Skill** | Call 280+ models, generate 4K assets & query live USD rates via CLI | [Link](https://quickrouter.ai/en/leaderboard) | [GitHub](https://github.com/YunSongMax/quickrouter-cli-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-cli-skill?style=social)](https://github.com/YunSongMax/quickrouter-cli-skill) |
+| 2 | **QuickRouter API Integration Skill** | Scaffold production OpenAI /v1, Responses & Anthropic /v1/messages apps | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-skill?style=social)](https://github.com/YunSongMax/quickrouter-api-skill) |
+
+## Client & Ecosystem SDKs
+
+Desktop workspace (with built-in limited-time free models & daily free quota), 19-client configurator, MCP server, and framework providers.
+
+| # | Name | Description | Online | Repo / Download | Stars |
+| :-: | --- | --- | :-: | :-: | :-: |
+| 1 | **QuickRouter Desktop 2.0** | 3-in-1 macOS & Windows workspace (coding, 4K studio, daily free-model quota) | [Link](https://quickrouter.ai/en/desktop-agent) | [Download](https://quickrouter.ai/en/download) | ![Desktop](https://img.shields.io/badge/v2.0.3-macOS%20%7C%20Win-7440E8) |
+| 2 | **Claude Code & Gateway Switcher** | 1-command gateway switcher & monthly Prompt-Cache bill calculator | [Link](https://quickrouter.ai/en/switch/openrouter) | [GitHub](https://github.com/YunSongMax/claude-code-gateway-switcher) | [![Stars](https://img.shields.io/github/stars/YunSongMax/claude-code-gateway-switcher?style=social)](https://github.com/YunSongMax/claude-code-gateway-switcher) |
+| 3 | **QuickRouter MCP Server** | Official MCP server for model lookup, token cost math & multi-model chat | [npm](https://www.npmjs.com/package/quickrouter-mcp-server) | [GitHub](https://github.com/YunSongMax/quickrouter-mcp-server) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-mcp-server?style=social)](https://github.com/YunSongMax/quickrouter-mcp-server) |
+| 4 | **Dify Official Plugin** | Dify plugin with automatic fallback_model routing & live billing catalog | [Market](https://marketplace.dify.ai/plugin/yunsongmax/quickrouter) | [GitHub](https://github.com/YunSongMax/quickrouter-dify-plugin) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-dify-plugin?style=social)](https://github.com/YunSongMax/quickrouter-dify-plugin) |
+| 5 | **Vercel AI SDK 7 Provider** | Vercel AI SDK 7 provider with streaming, tool calls & structured JSON | [npm](https://www.npmjs.com/package/quickrouter-ai-sdk-provider) | [GitHub](https://github.com/YunSongMax/quickrouter-ai-sdk-provider) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-ai-sdk-provider?style=social)](https://github.com/YunSongMax/quickrouter-ai-sdk-provider) |
+| 6 | **LangChain Python Provider** | LangChain Python chat model with streaming & multi-model failover | [PyPI](https://pypi.org/project/langchain-quickrouter/) | [GitHub](https://github.com/YunSongMax/langchain-quickrouter) | [![Stars](https://img.shields.io/github/stars/YunSongMax/langchain-quickrouter?style=social)](https://github.com/YunSongMax/langchain-quickrouter) |
+
+## Open-Source AI Tools & Pricing Ledgers
+
+Ready-to-fork vertical AI studios, live USD price trackers, and multi-protocol starter kits.
+
+| # | Name | Description | Online | Repo / Download | Stars |
+| :-: | --- | --- | :-: | :-: | :-: |
+| 1 | **AI Short Drama 4K Video Generator** | AI short-drama script breakdown, character-locked 4K frames & audio-video | [Studio](https://quickrouter.ai/en/studio) | [GitHub](https://github.com/YunSongMax/ai-short-drama-generator) | [![Stars](https://img.shields.io/github/stars/YunSongMax/ai-short-drama-generator?style=social)](https://github.com/YunSongMax/ai-short-drama-generator) |
+| 2 | **AI E-Commerce 4K Product Studio** | 4K e-commerce product scene photography & multilingual listing generator | [Templates](https://studio.quickrouter.ai/templates) | [GitHub](https://github.com/YunSongMax/ai-ecommerce-4k-studio) | [![Stars](https://img.shields.io/github/stars/YunSongMax/ai-ecommerce-4k-studio?style=social)](https://github.com/YunSongMax/ai-ecommerce-4k-studio) |
+| 3 | **Live 280+ LLM API Pricing Index** | Open real-time USD pricing index & 100+ monthly workload comparisons | [Live](https://quickrouter.ai/en/pricing) | [GitHub](https://github.com/YunSongMax/llm-api-pricing-index) | [![Stars](https://img.shields.io/github/stars/YunSongMax/llm-api-pricing-index?style=social)](https://github.com/YunSongMax/llm-api-pricing-index) |
+| 4 | **Workflows & n8n Integrations** | Importable n8n workflows, Python/Node starters & multi-client configs | [Compare](https://quickrouter.ai/en/compare) | [GitHub](https://github.com/YunSongMax/quickrouter-integrations) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-integrations?style=social)](https://github.com/YunSongMax/quickrouter-integrations) |
+| 5 | **Multi-Protocol API Examples** | cURL, Python & TypeScript examples across Chat, Responses & Messages | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-examples) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-examples?style=social)](https://github.com/YunSongMax/quickrouter-api-examples) |
+| 6 | **Multi-Model Gateway Guide** | Multi-model API gateway architecture & 19-IDE setup handbook | [Offers](https://quickrouter.ai/en/offers) | [GitHub](https://github.com/YunSongMax/ai-api-proxy-guide) | [![Stars](https://img.shields.io/github/stars/YunSongMax/ai-api-proxy-guide?style=social)](https://github.com/YunSongMax/ai-api-proxy-guide) |
