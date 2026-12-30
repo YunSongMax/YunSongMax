@@ -8,7 +8,7 @@
 
 ## 在线即开即用体验
 
-全部 280+ 款全球大模型 API 与 1,200+ 套交互创作模板均可在 QuickRouter.AI 免部署在线使用：<a href="https://quickrouter.ai">官方网站</a> · <a href="https://studio.quickrouter.ai/zh/templates">Studio 免登录模板库</a> · <a href="https://quickrouter.ai/leaderboard">大模型实力与性价比排行榜</a> · <a href="https://quickrouter.ai/pricing">实时价格广场</a>。
+全部 280+ 款全球大模型 API 与 1,200+ 套交互创作模板均可在 QuickRouter.AI 免部署在线使用：<a href="https://quickrouter.ai">官方网站</a> · <a href="https://studio.quickrouter.ai/zh/templates">Studio 免登录模板库</a> · <a href="https://quickrouter.ai/leaderboard">大模型实力与性价比排行榜</a> · <a href="https://quickrouter.ai/showcase">提示词案例库（120 案例）</a> · <a href="https://quickrouter.ai/pricing">实时价格广场</a>。
 
 建议先在线体验或免费注册领取试用额度（按量计费无月租，支持支付宝/微信/国际卡），再从下方开源矩阵挑选感兴趣的项目进行私有部署或二次开发。
 
@@ -20,6 +20,7 @@
 | :-: | --- | --- | :-: | :-: | :-: |
 | 1 | **QuickRouter CLI Skill** | 通过 CLI 调用热门大模型、直接生成 4K 图片视频素材并查询实时分组美元价 | [Link](https://quickrouter.ai/leaderboard) | [GitHub](https://github.com/YunSongMax/quickrouter-cli-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-cli-skill?style=social)](https://github.com/YunSongMax/quickrouter-cli-skill) |
 | 2 | **QuickRouter API Integration Skill** | 辅助 AI 编程助手自动接入全部 280+ 模型（/v1、/v1/responses、/v1/messages） | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-skill?style=social)](https://github.com/YunSongMax/quickrouter-api-skill) |
+| 3 | **多模态提示词实战库 Skill** | 120 套 4K 海报/有声短剧/3D 游戏/工程 Agent 可直跑提示词与 .md 接口 | [案例库](https://quickrouter.ai/showcase) | [GitHub](https://github.com/YunSongMax/multimodal-api-prompt-cookbook) | [![Stars](https://img.shields.io/github/stars/YunSongMax/multimodal-api-prompt-cookbook?style=social)](https://github.com/YunSongMax/multimodal-api-prompt-cookbook) |
 
 ## 客户端与官方生态插件
 

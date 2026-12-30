@@ -8,7 +8,7 @@
 
 ## Experiencia Online (Sin Despliegue)
 
-Más de 280 APIs de modelos IA y 1,200+ plantillas interactivas disponibles online sin instalación: <a href="https://quickrouter.ai/es">Sitio Oficial</a> · <a href="https://studio.quickrouter.ai/es/templates">Plantillas Studio</a> · <a href="https://quickrouter.ai/es/leaderboard">Ranking de Modelos IA</a> · <a href="https://quickrouter.ai/es/pricing">Precios en Vivo</a>.
+Más de 280 APIs de modelos IA y 1,200+ plantillas interactivas disponibles online sin instalación: <a href="https://quickrouter.ai/es">Sitio Oficial</a> · <a href="https://studio.quickrouter.ai/es/templates">Plantillas Studio</a> · <a href="https://quickrouter.ai/es/leaderboard">Ranking de Modelos IA</a> · <a href="https://quickrouter.ai/es/showcase">Galería de Prompts (120 Casos)</a> · <a href="https://quickrouter.ai/es/pricing">Precios en Vivo</a>.
 
 Recomendamos probar primero la plataforma online con crédito de prueba gratuito y luego elegir los repositorios de código abierto para desarrollo secundario.
 
@@ -20,6 +20,7 @@ Facilita que Claude Code, Codex, Cursor y Antigravity utilicen nuestros 280+ mod
 | :-: | --- | --- | :-: | :-: | :-: |
 | 1 | **QuickRouter CLI Skill** | Call 280+ models, generate 4K assets & query live USD rates via CLI | [Link](https://quickrouter.ai/es/leaderboard) | [GitHub](https://github.com/YunSongMax/quickrouter-cli-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-cli-skill?style=social)](https://github.com/YunSongMax/quickrouter-cli-skill) |
 | 2 | **QuickRouter API Integration Skill** | Scaffold production OpenAI /v1, Responses & Anthropic /v1/messages apps | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-skill?style=social)](https://github.com/YunSongMax/quickrouter-api-skill) |
+| 3 | **Multimodal Prompt Cookbook Skill** | 120 prompts ejecutables de pósters 4K, vídeo con audio, juegos 3D y agentes (.md) | [Galería](https://quickrouter.ai/es/showcase) | [GitHub](https://github.com/YunSongMax/multimodal-api-prompt-cookbook) | [![Stars](https://img.shields.io/github/stars/YunSongMax/multimodal-api-prompt-cookbook?style=social)](https://github.com/YunSongMax/multimodal-api-prompt-cookbook) |
 
 ## Clientes y Ecosistema Oficial
 

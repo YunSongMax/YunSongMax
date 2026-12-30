@@ -8,7 +8,7 @@
 
 ## 온라인 즉시 체험 (배포 불필요)
 
-280개 이상의 AI 모델 API 와 1,200개 이상의 무로그인 템플릿을 배포 없이 바로 사용할 수 있습니다: <a href="https://quickrouter.ai/ko">공식 사이트</a> · <a href="https://studio.quickrouter.ai/ko/templates">Studio 템플릿</a> · <a href="https://quickrouter.ai/ko/leaderboard">AI 모델 리더보드</a> · <a href="https://quickrouter.ai/ko/pricing">실시간 요금표</a>.
+280개 이상의 AI 모델 API 와 1,200개 이상의 무로그인 템플릿을 배포 없이 바로 사용할 수 있습니다: <a href="https://quickrouter.ai/ko">공식 사이트</a> · <a href="https://studio.quickrouter.ai/ko/templates">Studio 템플릿</a> · <a href="https://quickrouter.ai/ko/leaderboard">AI 모델 리더보드</a> · <a href="https://quickrouter.ai/ko/showcase">프롬프트 사례집 (120선)</a> · <a href="https://quickrouter.ai/ko/pricing">실시간 요금표</a>.
 
 먼저 온라인에서 체험하거나 무료 가입 체험 크레딧을 받은 뒤, 아래 오픈소스 프로젝트를 포크하여 자체 서비스에 연동해 보세요.
 
@@ -20,6 +20,7 @@ Claude Code, Codex, Cursor, Antigravity 에이전트에서 280+ 모델 및 4K �
 | :-: | --- | --- | :-: | :-: | :-: |
 | 1 | **QuickRouter CLI Skill** | Call 280+ models, generate 4K assets & query live USD rates via CLI | [Link](https://quickrouter.ai/ko/leaderboard) | [GitHub](https://github.com/YunSongMax/quickrouter-cli-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-cli-skill?style=social)](https://github.com/YunSongMax/quickrouter-cli-skill) |
 | 2 | **QuickRouter API Integration Skill** | Scaffold production OpenAI /v1, Responses & Anthropic /v1/messages apps | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-skill?style=social)](https://github.com/YunSongMax/quickrouter-api-skill) |
+| 3 | **멀티모달 프롬프트 쿡북 Skill** | 4K 포스터·오디오 비디오·3D 게임·코딩 에이전트 120개 프롬프트 및 .md 엔드포인트 | [사례집](https://quickrouter.ai/ko/showcase) | [GitHub](https://github.com/YunSongMax/multimodal-api-prompt-cookbook) | [![Stars](https://img.shields.io/github/stars/YunSongMax/multimodal-api-prompt-cookbook?style=social)](https://github.com/YunSongMax/multimodal-api-prompt-cookbook) |
 
 ## 클라이언트 & 공식 SDK 생태계
 

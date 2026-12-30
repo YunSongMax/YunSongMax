@@ -8,7 +8,7 @@
 
 ## Trải Nghiệm Trực Tuyến (Không Cần Triển Khai)
 
-Hơn 280 API mô hình AI và 1.200+ mẫu sáng tạo dùng ngay không cần cài đặt tại QuickRouter.AI: <a href="https://quickrouter.ai/vi">Trang chủ</a> · <a href="https://studio.quickrouter.ai/vi/templates">Kho mẫu Studio</a> · <a href="https://quickrouter.ai/vi/leaderboard">Bảng xếp hạng AI</a> · <a href="https://quickrouter.ai/vi/pricing">Bảng giá trực tiếp</a>.
+Hơn 280 API mô hình AI và 1.200+ mẫu sáng tạo dùng ngay không cần cài đặt tại QuickRouter.AI: <a href="https://quickrouter.ai/vi">Trang chủ</a> · <a href="https://studio.quickrouter.ai/vi/templates">Kho mẫu Studio</a> · <a href="https://quickrouter.ai/vi/leaderboard">Bảng xếp hạng AI</a> · <a href="https://quickrouter.ai/vi/showcase">Thư viện Prompt (120 mẫu)</a> · <a href="https://quickrouter.ai/vi/pricing">Bảng giá trực tiếp</a>.
 
 Khuyên bạn nên trải nghiệm trực tuyến và nhận tín dụng dùng thử miễn phí trước, sau đó chọn các dự án mã nguồn mở bên dưới để tùy biến riêng.
 
@@ -20,6 +20,7 @@ Giúp Claude Code, Codex, Cursor & Antigravity gọi hơn 280 mô hình và tạ
 | :-: | --- | --- | :-: | :-: | :-: |
 | 1 | **QuickRouter CLI Skill** | Call 280+ models, generate 4K assets & query live USD rates via CLI | [Link](https://quickrouter.ai/vi/leaderboard) | [GitHub](https://github.com/YunSongMax/quickrouter-cli-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-cli-skill?style=social)](https://github.com/YunSongMax/quickrouter-cli-skill) |
 | 2 | **QuickRouter API Integration Skill** | Scaffold production OpenAI /v1, Responses & Anthropic /v1/messages apps | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-skill?style=social)](https://github.com/YunSongMax/quickrouter-api-skill) |
+| 3 | **Multimodal Prompt Cookbook Skill** | 120 prompt chạy ngay cho poster 4K, video có tiếng, game 3D & agent (.md) | [Thư viện](https://quickrouter.ai/vi/showcase) | [GitHub](https://github.com/YunSongMax/multimodal-api-prompt-cookbook) | [![Stars](https://img.shields.io/github/stars/YunSongMax/multimodal-api-prompt-cookbook?style=social)](https://github.com/YunSongMax/multimodal-api-prompt-cookbook) |
 
 ## Ứng Dụng Khách & Hệ Sinh Thái SDK
 

@@ -8,7 +8,7 @@
 
 ## Online Experience
 
-All 280+ AI model APIs and 1,200+ interactive creation templates can be used online without deployment on the QuickRouter.AI platform: <a href="https://quickrouter.ai/en">Website</a> · <a href="https://studio.quickrouter.ai/templates">Studio Templates</a> · <a href="https://quickrouter.ai/en/leaderboard">AI Model Leaderboard</a> · <a href="https://quickrouter.ai/en/pricing">Live Pricing</a>.
+All 280+ AI model APIs and 1,200+ interactive creation templates can be used online without deployment on the QuickRouter.AI platform: <a href="https://quickrouter.ai/en">Website</a> · <a href="https://studio.quickrouter.ai/templates">Studio Templates</a> · <a href="https://quickrouter.ai/en/leaderboard">AI Model Leaderboard</a> · <a href="https://quickrouter.ai/en/showcase">Prompt Showcase (120 Cases)</a> · <a href="https://quickrouter.ai/en/pricing">Live Pricing</a>.
 
 We recommend experiencing the online workspace or claiming a free starter trial API key first, then picking any open-source project below for secondary development or private integration.
 
@@ -20,6 +20,7 @@ Make it effortless for Claude Code, Codex CLI, Cursor & Antigravity to call 280+
 | :-: | --- | --- | :-: | :-: | :-: |
 | 1 | **QuickRouter CLI Skill** | Call 280+ models, generate 4K assets & query live USD rates via CLI | [Link](https://quickrouter.ai/en/leaderboard) | [GitHub](https://github.com/YunSongMax/quickrouter-cli-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-cli-skill?style=social)](https://github.com/YunSongMax/quickrouter-cli-skill) |
 | 2 | **QuickRouter API Integration Skill** | Scaffold production OpenAI /v1, Responses & Anthropic /v1/messages apps | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-skill?style=social)](https://github.com/YunSongMax/quickrouter-api-skill) |
+| 3 | **Multimodal Prompt Cookbook Skill** | 120 runnable 4K poster, audio-video, 3D game & coding prompts (.md) | [Showcase](https://quickrouter.ai/en/showcase) | [GitHub](https://github.com/YunSongMax/multimodal-api-prompt-cookbook) | [![Stars](https://img.shields.io/github/stars/YunSongMax/multimodal-api-prompt-cookbook?style=social)](https://github.com/YunSongMax/multimodal-api-prompt-cookbook) |
 
 ## Client & Ecosystem SDKs
 

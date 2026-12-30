@@ -8,7 +8,7 @@
 
 ## Онлайн-доступ без развёртывания
 
-Более 280 API ИИ-моделей и 1 200+ готовых шаблонов доступны онлайн без установки: <a href="https://quickrouter.ai/ru">Официальный сайт</a> · <a href="https://studio.quickrouter.ai/ru/templates">Шаблоны Studio</a> · <a href="https://quickrouter.ai/ru/leaderboard">Рейтинг ИИ-моделей</a> · <a href="https://quickrouter.ai/ru/pricing">Тарифы онлайн</a>.
+Более 280 API ИИ-моделей и 1 200+ готовых шаблонов доступны онлайн без установки: <a href="https://quickrouter.ai/ru">Официальный сайт</a> · <a href="https://studio.quickrouter.ai/ru/templates">Шаблоны Studio</a> · <a href="https://quickrouter.ai/ru/leaderboard">Рейтинг ИИ-моделей</a> · <a href="https://quickrouter.ai/ru/showcase">Галерея промптов (120 кейсов)</a> · <a href="https://quickrouter.ai/ru/pricing">Тарифы онлайн</a>.
 
 Рекомендуем сначала протестировать платформу онлайн с бесплатным пробным балансом, а затем выбрать нужные open-source проекты из списка ниже.
 
@@ -20,6 +20,7 @@
 | :-: | --- | --- | :-: | :-: | :-: |
 | 1 | **QuickRouter CLI Skill** | Call 280+ models, generate 4K assets & query live USD rates via CLI | [Link](https://quickrouter.ai/ru/leaderboard) | [GitHub](https://github.com/YunSongMax/quickrouter-cli-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-cli-skill?style=social)](https://github.com/YunSongMax/quickrouter-cli-skill) |
 | 2 | **QuickRouter API Integration Skill** | Scaffold production OpenAI /v1, Responses & Anthropic /v1/messages apps | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-skill?style=social)](https://github.com/YunSongMax/quickrouter-api-skill) |
+| 3 | **Multimodal Prompt Cookbook Skill** | 120 готовых промптов (4K постеры, аудио-видео, 3D игры, агенты) и .md API | [Галерея](https://quickrouter.ai/ru/showcase) | [GitHub](https://github.com/YunSongMax/multimodal-api-prompt-cookbook) | [![Stars](https://img.shields.io/github/stars/YunSongMax/multimodal-api-prompt-cookbook?style=social)](https://github.com/YunSongMax/multimodal-api-prompt-cookbook) |
 
 ## Клиенты и официальные плагины
 

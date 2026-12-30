@@ -8,7 +8,7 @@
 
 ## オンライン体験（デプロイ不要）
 
-280 以上の AI モデル API と 1,200 以上の制作テンプレートをデプロイ不要で今すぐ利用可能：<a href="https://quickrouter.ai/ja">公式サイト</a> · <a href="https://studio.quickrouter.ai/ja/templates">Studio テンプレート</a> · <a href="https://quickrouter.ai/ja/leaderboard">AI モデルランキング</a> · <a href="https://quickrouter.ai/ja/pricing">リアルタイム料金表</a>。
+280 以上の AI モデル API と 1,200 以上の制作テンプレートをデプロイ不要で今すぐ利用可能：<a href="https://quickrouter.ai/ja">公式サイト</a> · <a href="https://studio.quickrouter.ai/ja/templates">Studio テンプレート</a> · <a href="https://quickrouter.ai/ja/leaderboard">AI モデルランキング</a> · <a href="https://quickrouter.ai/ja/showcase">プロンプト事例集（120選）</a> · <a href="https://quickrouter.ai/ja/pricing">リアルタイム料金表</a>。
 
 まずはオンライン体験または無料登録でお試しクレジットを受け取り、目的に合うオープンソースプロジェクトを二次開発・自社導入にご活用ください。
 
@@ -20,6 +20,7 @@ Claude Code・Codex・Cursor・Antigravity から 280+ モデルと 4K 画像/�
 | :-: | --- | --- | :-: | :-: | :-: |
 | 1 | **QuickRouter CLI Skill** | Call 280+ models, generate 4K assets & query live USD rates via CLI | [Link](https://quickrouter.ai/ja/leaderboard) | [GitHub](https://github.com/YunSongMax/quickrouter-cli-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-cli-skill?style=social)](https://github.com/YunSongMax/quickrouter-cli-skill) |
 | 2 | **QuickRouter API Integration Skill** | Scaffold production OpenAI /v1, Responses & Anthropic /v1/messages apps | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-skill) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-skill?style=social)](https://github.com/YunSongMax/quickrouter-api-skill) |
+| 3 | **マルチモーダル Prompt Cookbook Skill** | 4Kポスター・音声動画・3Dゲーム・開発エージェント用120事例と.md API | [事例集](https://quickrouter.ai/ja/showcase) | [GitHub](https://github.com/YunSongMax/multimodal-api-prompt-cookbook) | [![Stars](https://img.shields.io/github/stars/YunSongMax/multimodal-api-prompt-cookbook?style=social)](https://github.com/YunSongMax/multimodal-api-prompt-cookbook) |
 
 ## クライアント & 公式 SDK エコシステム
 
