@@ -8,7 +8,7 @@
 
 ## Онлайн-доступ без развёртывания
 
-Более 280 API ИИ-моделей и 1 200+ готовых шаблонов доступны онлайн без установки: <a href="https://quickrouter.ai/ru">Официальный сайт</a> · <a href="https://studio.quickrouter.ai/ru/templates">Шаблоны Studio</a> · <a href="https://quickrouter.ai/ru/leaderboard">Рейтинг ИИ-моделей</a> · <a href="https://quickrouter.ai/ru/showcase">Галерея промптов (120 кейсов)</a> · <a href="https://quickrouter.ai/ru/pricing">Тарифы онлайн</a>.
+Более 280 API ИИ-моделей и 1 200+ готовых шаблонов доступны онлайн без установки: <a href="https://quickrouter.ai/ru">Официальный сайт</a> · <a href="https://studio.quickrouter.ai/ru/templates">Шаблоны Studio</a> · <a href="https://quickrouter.ai/ru/leaderboard">Рейтинг ИИ-моделей</a> · <a href="https://quickrouter.ai/ru/models">Каталог 279+ моделей</a> · <a href="https://quickrouter.ai/ru/showcase">Галерея промптов (120 кейсов)</a> · <a href="https://quickrouter.ai/ru/pricing">Тарифы онлайн</a>.
 
 Рекомендуем сначала протестировать платформу онлайн с бесплатным пробным балансом, а затем выбрать нужные open-source проекты из списка ниже.
 
@@ -47,3 +47,4 @@
 | 4 | **Workflows & n8n Integrations** | Importable n8n workflows, Python/Node starters & multi-client configs | [Compare](https://quickrouter.ai/en/compare) | [GitHub](https://github.com/YunSongMax/quickrouter-integrations) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-integrations?style=social)](https://github.com/YunSongMax/quickrouter-integrations) |
 | 5 | **Multi-Protocol API Examples** | cURL, Python & TypeScript examples across Chat, Responses & Messages | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-examples) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-examples?style=social)](https://github.com/YunSongMax/quickrouter-api-examples) |
 | 6 | **Multi-Model Gateway Guide** | Multi-model API gateway architecture & 19-IDE setup handbook | [Offers](https://quickrouter.ai/en/offers) | [GitHub](https://github.com/YunSongMax/ai-api-proxy-guide) | [![Stars](https://img.shields.io/github/stars/YunSongMax/ai-api-proxy-guide?style=social)](https://github.com/YunSongMax/ai-api-proxy-guide) |
+| 7 | **Мультиязычный бенчмарк стоимости LLM** | CLI-расчёт месячных затрат ИИ-агентов с кэшем промптов на 7 языках | [Модели](https://quickrouter.ai/ru/models) | [GitHub](https://github.com/YunSongMax/multilingual-llm-api-benchmarks) | [![Stars](https://img.shields.io/github/stars/YunSongMax/multilingual-llm-api-benchmarks?style=social)](https://github.com/YunSongMax/multilingual-llm-api-benchmarks) |

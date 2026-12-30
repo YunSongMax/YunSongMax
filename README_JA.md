@@ -8,7 +8,7 @@
 
 ## オンライン体験（デプロイ不要）
 
-280 以上の AI モデル API と 1,200 以上の制作テンプレートをデプロイ不要で今すぐ利用可能：<a href="https://quickrouter.ai/ja">公式サイト</a> · <a href="https://studio.quickrouter.ai/ja/templates">Studio テンプレート</a> · <a href="https://quickrouter.ai/ja/leaderboard">AI モデルランキング</a> · <a href="https://quickrouter.ai/ja/showcase">プロンプト事例集（120選）</a> · <a href="https://quickrouter.ai/ja/pricing">リアルタイム料金表</a>。
+280 以上の AI モデル API と 1,200 以上の制作テンプレートをデプロイ不要で今すぐ利用可能：<a href="https://quickrouter.ai/ja">公式サイト</a> · <a href="https://studio.quickrouter.ai/ja/templates">Studio テンプレート</a> · <a href="https://quickrouter.ai/ja/leaderboard">AI モデルランキング</a> · <a href="https://quickrouter.ai/ja/models">279+ モデル仕様一覧</a> · <a href="https://quickrouter.ai/ja/showcase">プロンプト事例集（120選）</a> · <a href="https://quickrouter.ai/ja/pricing">リアルタイム料金表</a>。
 
 まずはオンライン体験または無料登録でお試しクレジットを受け取り、目的に合うオープンソースプロジェクトを二次開発・自社導入にご活用ください。
 
@@ -47,3 +47,4 @@ AI 短編ドラマ生成、EC 用 4K 商品撮影、リアルタイム USD 料�
 | 4 | **Workflows & n8n Integrations** | Importable n8n workflows, Python/Node starters & multi-client configs | [Compare](https://quickrouter.ai/en/compare) | [GitHub](https://github.com/YunSongMax/quickrouter-integrations) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-integrations?style=social)](https://github.com/YunSongMax/quickrouter-integrations) |
 | 5 | **Multi-Protocol API Examples** | cURL, Python & TypeScript examples across Chat, Responses & Messages | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-examples) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-examples?style=social)](https://github.com/YunSongMax/quickrouter-api-examples) |
 | 6 | **Multi-Model Gateway Guide** | Multi-model API gateway architecture & 19-IDE setup handbook | [Offers](https://quickrouter.ai/en/offers) | [GitHub](https://github.com/YunSongMax/ai-api-proxy-guide) | [![Stars](https://img.shields.io/github/stars/YunSongMax/ai-api-proxy-guide?style=social)](https://github.com/YunSongMax/ai-api-proxy-guide) |
+| 7 | **7言語 LLM 月額コスト試算 CLI** | キャッシュ命中率対応の30日間エージェント費用試算と7言語モデル索引 | [モデル一覧](https://quickrouter.ai/ja/models) | [GitHub](https://github.com/YunSongMax/multilingual-llm-api-benchmarks) | [![Stars](https://img.shields.io/github/stars/YunSongMax/multilingual-llm-api-benchmarks?style=social)](https://github.com/YunSongMax/multilingual-llm-api-benchmarks) |

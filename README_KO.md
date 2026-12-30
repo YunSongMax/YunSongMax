@@ -8,7 +8,7 @@
 
 ## 온라인 즉시 체험 (배포 불필요)
 
-280개 이상의 AI 모델 API 와 1,200개 이상의 무로그인 템플릿을 배포 없이 바로 사용할 수 있습니다: <a href="https://quickrouter.ai/ko">공식 사이트</a> · <a href="https://studio.quickrouter.ai/ko/templates">Studio 템플릿</a> · <a href="https://quickrouter.ai/ko/leaderboard">AI 모델 리더보드</a> · <a href="https://quickrouter.ai/ko/showcase">프롬프트 사례집 (120선)</a> · <a href="https://quickrouter.ai/ko/pricing">실시간 요금표</a>.
+280개 이상의 AI 모델 API 와 1,200개 이상의 무로그인 템플릿을 배포 없이 바로 사용할 수 있습니다: <a href="https://quickrouter.ai/ko">공식 사이트</a> · <a href="https://studio.quickrouter.ai/ko/templates">Studio 템플릿</a> · <a href="https://quickrouter.ai/ko/leaderboard">AI 모델 리더보드</a> · <a href="https://quickrouter.ai/ko/models">279+ 모델 디렉터리</a> · <a href="https://quickrouter.ai/ko/showcase">프롬프트 사례집 (120선)</a> · <a href="https://quickrouter.ai/ko/pricing">실시간 요금표</a>.
 
 먼저 온라인에서 체험하거나 무료 가입 체험 크레딧을 받은 뒤, 아래 오픈소스 프로젝트를 포크하여 자체 서비스에 연동해 보세요.
 
@@ -47,3 +47,4 @@ AI 숏폼 드라마 생성기, 이커머스 4K 상품 스튜디오, 실시간 US
 | 4 | **Workflows & n8n Integrations** | Importable n8n workflows, Python/Node starters & multi-client configs | [Compare](https://quickrouter.ai/en/compare) | [GitHub](https://github.com/YunSongMax/quickrouter-integrations) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-integrations?style=social)](https://github.com/YunSongMax/quickrouter-integrations) |
 | 5 | **Multi-Protocol API Examples** | cURL, Python & TypeScript examples across Chat, Responses & Messages | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-examples) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-examples?style=social)](https://github.com/YunSongMax/quickrouter-api-examples) |
 | 6 | **Multi-Model Gateway Guide** | Multi-model API gateway architecture & 19-IDE setup handbook | [Offers](https://quickrouter.ai/en/offers) | [GitHub](https://github.com/YunSongMax/ai-api-proxy-guide) | [![Stars](https://img.shields.io/github/stars/YunSongMax/ai-api-proxy-guide?style=social)](https://github.com/YunSongMax/ai-api-proxy-guide) |
+| 7 | **7개국어 LLM 비용 벤치마크 CLI** | 프롬프트 캐시 적중률 기반 30일 에이전트 비용 계산기 및 7개국어 모델 가이드 | [모델 목록](https://quickrouter.ai/ko/models) | [GitHub](https://github.com/YunSongMax/multilingual-llm-api-benchmarks) | [![Stars](https://img.shields.io/github/stars/YunSongMax/multilingual-llm-api-benchmarks?style=social)](https://github.com/YunSongMax/multilingual-llm-api-benchmarks) |

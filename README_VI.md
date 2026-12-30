@@ -8,7 +8,7 @@
 
 ## Trải Nghiệm Trực Tuyến (Không Cần Triển Khai)
 
-Hơn 280 API mô hình AI và 1.200+ mẫu sáng tạo dùng ngay không cần cài đặt tại QuickRouter.AI: <a href="https://quickrouter.ai/vi">Trang chủ</a> · <a href="https://studio.quickrouter.ai/vi/templates">Kho mẫu Studio</a> · <a href="https://quickrouter.ai/vi/leaderboard">Bảng xếp hạng AI</a> · <a href="https://quickrouter.ai/vi/showcase">Thư viện Prompt (120 mẫu)</a> · <a href="https://quickrouter.ai/vi/pricing">Bảng giá trực tiếp</a>.
+Hơn 280 API mô hình AI và 1.200+ mẫu sáng tạo dùng ngay không cần cài đặt tại QuickRouter.AI: <a href="https://quickrouter.ai/vi">Trang chủ</a> · <a href="https://studio.quickrouter.ai/vi/templates">Kho mẫu Studio</a> · <a href="https://quickrouter.ai/vi/leaderboard">Bảng xếp hạng AI</a> · <a href="https://quickrouter.ai/vi/models">Danh mục 279+ Mô hình</a> · <a href="https://quickrouter.ai/vi/showcase">Thư viện Prompt (120 mẫu)</a> · <a href="https://quickrouter.ai/vi/pricing">Bảng giá trực tiếp</a>.
 
 Khuyên bạn nên trải nghiệm trực tuyến và nhận tín dụng dùng thử miễn phí trước, sau đó chọn các dự án mã nguồn mở bên dưới để tùy biến riêng.
 
@@ -47,3 +47,4 @@ Bộ tạo phim ngắn AI 4K, ảnh thương mại điện tử 4K, sổ cái gi
 | 4 | **Workflows & n8n Integrations** | Importable n8n workflows, Python/Node starters & multi-client configs | [Compare](https://quickrouter.ai/en/compare) | [GitHub](https://github.com/YunSongMax/quickrouter-integrations) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-integrations?style=social)](https://github.com/YunSongMax/quickrouter-integrations) |
 | 5 | **Multi-Protocol API Examples** | cURL, Python & TypeScript examples across Chat, Responses & Messages | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-examples) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-examples?style=social)](https://github.com/YunSongMax/quickrouter-api-examples) |
 | 6 | **Multi-Model Gateway Guide** | Multi-model API gateway architecture & 19-IDE setup handbook | [Offers](https://quickrouter.ai/en/offers) | [GitHub](https://github.com/YunSongMax/ai-api-proxy-guide) | [![Stars](https://img.shields.io/github/stars/YunSongMax/ai-api-proxy-guide?style=social)](https://github.com/YunSongMax/ai-api-proxy-guide) |
+| 7 | **Benchmark Chi Phí LLM Đa Ngôn Ngữ** | CLI tính chi phí 30 ngày có Prompt Cache & danh mục mô hình 7 ngôn ngữ | [Mô hình](https://quickrouter.ai/vi/models) | [GitHub](https://github.com/YunSongMax/multilingual-llm-api-benchmarks) | [![Stars](https://img.shields.io/github/stars/YunSongMax/multilingual-llm-api-benchmarks?style=social)](https://github.com/YunSongMax/multilingual-llm-api-benchmarks) |

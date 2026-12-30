@@ -8,7 +8,7 @@
 
 ## 在线即开即用体验
 
-全部 280+ 款全球大模型 API 与 1,200+ 套交互创作模板均可在 QuickRouter.AI 免部署在线使用：<a href="https://quickrouter.ai">官方网站</a> · <a href="https://studio.quickrouter.ai/zh/templates">Studio 免登录模板库</a> · <a href="https://quickrouter.ai/leaderboard">大模型实力与性价比排行榜</a> · <a href="https://quickrouter.ai/showcase">提示词案例库（120 案例）</a> · <a href="https://quickrouter.ai/pricing">实时价格广场</a>。
+全部 280+ 款全球大模型 API 与 1,200+ 套交互创作模板均可在 QuickRouter.AI 免部署在线使用：<a href="https://quickrouter.ai">官方网站</a> · <a href="https://studio.quickrouter.ai/zh/templates">Studio 免登录模板库</a> · <a href="https://quickrouter.ai/leaderboard">大模型实力与性价比排行榜</a> · <a href="https://quickrouter.ai/models">279+ 模型接入目录</a> · <a href="https://quickrouter.ai/showcase">提示词案例库（120 案例）</a> · <a href="https://quickrouter.ai/pricing">实时价格广场</a>。
 
 建议先在线体验或免费注册领取试用额度（按量计费无月租，支持支付宝/微信/国际卡），再从下方开源矩阵挑选感兴趣的项目进行私有部署或二次开发。
 
@@ -47,3 +47,4 @@
 | 4 | **Workflows & n8n Integrations** | 可导入 n8n 容灾工作流、Python/Node 调用样例与多客户端验证配置 | [Compare](https://quickrouter.ai/compare) | [GitHub](https://github.com/YunSongMax/quickrouter-integrations) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-integrations?style=social)](https://github.com/YunSongMax/quickrouter-integrations) |
 | 5 | **Multi-Protocol API Examples** | 覆盖 Chat Completions、Responses 与 Anthropic Messages 的多语言示例 | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-examples) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-examples?style=social)](https://github.com/YunSongMax/quickrouter-api-examples) |
 | 6 | **Multi-Model Gateway Guide** | 多模型 API 网关选型、OpenRouter 1 行迁移与 19 款 IDE 避坑指南 | [Offers](https://quickrouter.ai/offers) | [GitHub](https://github.com/YunSongMax/ai-api-proxy-guide) | [![Stars](https://img.shields.io/github/stars/YunSongMax/ai-api-proxy-guide?style=social)](https://github.com/YunSongMax/ai-api-proxy-guide) |
+| 7 | **7 语大模型月账单基准库** | 计入缓存命中率的 30 天编码 Agent 成本 CLI 与 7 语模型目录 | [模型目录](https://quickrouter.ai/models) | [GitHub](https://github.com/YunSongMax/multilingual-llm-api-benchmarks) | [![Stars](https://img.shields.io/github/stars/YunSongMax/multilingual-llm-api-benchmarks?style=social)](https://github.com/YunSongMax/multilingual-llm-api-benchmarks) |
