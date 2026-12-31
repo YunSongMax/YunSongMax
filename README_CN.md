@@ -48,3 +48,24 @@
 | 5 | **Multi-Protocol API Examples** | 覆盖 Chat Completions、Responses 与 Anthropic Messages 的多语言示例 | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-examples) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-examples?style=social)](https://github.com/YunSongMax/quickrouter-api-examples) |
 | 6 | **Multi-Model Gateway Guide** | 多模型 API 网关选型、OpenRouter 1 行迁移与 19 款 IDE 避坑指南 | [Offers](https://quickrouter.ai/offers) | [GitHub](https://github.com/YunSongMax/ai-api-proxy-guide) | [![Stars](https://img.shields.io/github/stars/YunSongMax/ai-api-proxy-guide?style=social)](https://github.com/YunSongMax/ai-api-proxy-guide) |
 | 7 | **7 语大模型月账单基准库** | 计入缓存命中率的 30 天编码 Agent 成本 CLI 与 7 语模型目录 | [模型目录](https://quickrouter.ai/models) | [GitHub](https://github.com/YunSongMax/multilingual-llm-api-benchmarks) | [![Stars](https://img.shields.io/github/stars/YunSongMax/multilingual-llm-api-benchmarks?style=social)](https://github.com/YunSongMax/multilingual-llm-api-benchmarks) |
+
+<!-- BEGIN:HUBS_2026 -->
+## 2026 开发者百科、MCP/Skills 榜单与多模态案例专库
+
+🎬 **[观看 104 秒官方全栈实录（19 款编程工具直连 + Studio 2.0 + Desktop 2.0.3）](https://youtu.be/OxzQX7dLauo)** · 📦 **[GitHub 7-Language Index (`awesome-mcp-servers-and-agent-skills-2026`)](https://github.com/YunSongMax/awesome-mcp-servers-and-agent-skills-2026)** · 📄 **[`https://quickrouter.ai/hubs.md`](https://quickrouter.ai/hubs.md)** · **[`https://quickrouter.ai/blog.md`](https://quickrouter.ai/blog.md)**
+
+| # | Hub / Benchmark | Live Portal | Pure `.md` |
+| :-: | --- | :-: | :-: |
+| H1 | **2026 热门 MCP Server Top 40 权威榜单** | [Hub ↗](https://quickrouter.ai/hubs/top-mcp-servers-2026) | [`.md`](https://quickrouter.ai/hubs/top-mcp-servers-2026.md) |
+| H2 | **2026 热门 AI Agent Skills 精选导航** | [Hub ↗](https://quickrouter.ai/hubs/hot-ai-agent-skills-2026) | [`.md`](https://quickrouter.ai/hubs/hot-ai-agent-skills-2026.md) |
+| H3 | **大模型主流评测基准百科全书** | [Hub ↗](https://quickrouter.ai/hubs/llm-benchmarks-encyclopedia) | [`.md`](https://quickrouter.ai/hubs/llm-benchmarks-encyclopedia.md) |
+| H4 | **大模型与 Agent 核心工程术语词典** | [Hub ↗](https://quickrouter.ai/hubs/llm-agent-glossary) | [`.md`](https://quickrouter.ai/hubs/llm-agent-glossary.md) |
+| H5 | **AIGC 图像视频音频多模态参数百科** | [Hub ↗](https://quickrouter.ai/hubs/aigc-multimodal-glossary) | [`.md`](https://quickrouter.ai/hubs/aigc-multimodal-glossary.md) |
+| H6 | **大模型 API 常见报错与限流排查手册** | [Hub ↗](https://quickrouter.ai/hubs/ai-api-error-troubleshooting) | [`.md`](https://quickrouter.ai/hubs/ai-api-error-troubleshooting.md) |
+| G1 | **代码做视频 Skill 深度横评：Lemo-Opuscar、HyperFrames 与 Remotion** | [Guide ↗](https://quickrouter.ai/blog/code-video-agent-skills-lemo-opuscar-remotion-hyperframes) | [`.md`](https://quickrouter.ai/blog/code-video-agent-skills-lemo-opuscar-remotion-hyperframes.md) |
+| G2 | **Claude Opus 5.6 与 Sonnet 5.6 深度评测：空间推理、WebGPU 3D 与账单拆解** | [Guide ↗](https://quickrouter.ai/blog/claude-opus-5-6-sonnet-5-6-benchmark-3d-coding-api-guide) | [`.md`](https://quickrouter.ai/blog/claude-opus-5-6-sonnet-5-6-benchmark-3d-coding-api-guide.md) |
+| G3 | **Gemini Helium 评测与选型：对比 Hydrogen / Neon 的输出 Token 节省测算** | [Guide ↗](https://quickrouter.ai/blog/gemini-helium-vs-hydrogen-neon-token-savings-api-guide) | [`.md`](https://quickrouter.ai/blog/gemini-helium-vs-hydrogen-neon-token-savings-api-guide.md) |
+| G4 | **GPT-6.3 Astra 架构与 Responses API 长程编码实战指南** | [Guide ↗](https://quickrouter.ai/blog/gpt-6-3-astra-benchmark-coding-responses-api-guide) | [`.md`](https://quickrouter.ai/blog/gpt-6-3-astra-benchmark-coding-responses-api-guide.md) |
+| G5 | **豆包 Seedance 2.6 与 2.6 Flash 原生音画同步与多机位运镜实战** | [Guide ↗](https://quickrouter.ai/blog/doubao-seedance-2-6-flash-audio-video-api-studio-guide) | [`.md`](https://quickrouter.ai/blog/doubao-seedance-2-6-flash-audio-video-api-studio-guide.md) |
+| G6 | **Gemini Nano Banana 3 实战：4K 电商精修、局部重打光与多图一致性** | [Guide ↗](https://quickrouter.ai/blog/gemini-nano-banana-3-4k-product-image-edit-api-guide) | [`.md`](https://quickrouter.ai/blog/gemini-nano-banana-3-4k-product-image-edit-api-guide.md) |
+<!-- END:HUBS_2026 -->

@@ -48,3 +48,24 @@ Ready-to-fork vertical AI studios, live USD price trackers, and multi-protocol s
 | 5 | **Multi-Protocol API Examples** | cURL, Python & TypeScript examples across Chat, Responses & Messages | [Docs](https://doc.quickrouter.ai/) | [GitHub](https://github.com/YunSongMax/quickrouter-api-examples) | [![Stars](https://img.shields.io/github/stars/YunSongMax/quickrouter-api-examples?style=social)](https://github.com/YunSongMax/quickrouter-api-examples) |
 | 6 | **Multi-Model Gateway Guide** | Multi-model API gateway architecture & 19-IDE setup handbook | [Offers](https://quickrouter.ai/en/offers) | [GitHub](https://github.com/YunSongMax/ai-api-proxy-guide) | [![Stars](https://img.shields.io/github/stars/YunSongMax/ai-api-proxy-guide?style=social)](https://github.com/YunSongMax/ai-api-proxy-guide) |
 | 7 | **7-Language Agent Cost Benchmarks** | 30-day prompt-cache & multimodal API cost CLI across 7 languages | [Models](https://quickrouter.ai/en/models) | [GitHub](https://github.com/YunSongMax/multilingual-llm-api-benchmarks) | [![Stars](https://img.shields.io/github/stars/YunSongMax/multilingual-llm-api-benchmarks?style=social)](https://github.com/YunSongMax/multilingual-llm-api-benchmarks) |
+
+<!-- BEGIN:HUBS_2026 -->
+## 2026 Developer Encyclopedias, MCP Rankings & Model Case Libraries
+
+🎬 **[Watch 104s Official Walkthrough (Claude Code, Codex, Studio 2.0 & Desktop 2.0.3)](https://youtu.be/luftXKhByKM)** · 📦 **[GitHub 7-Language Index (`awesome-mcp-servers-and-agent-skills-2026`)](https://github.com/YunSongMax/awesome-mcp-servers-and-agent-skills-2026)** · 📄 **[`https://quickrouter.ai/en/hubs.md`](https://quickrouter.ai/en/hubs.md)** · **[`https://quickrouter.ai/en/blog.md`](https://quickrouter.ai/en/blog.md)**
+
+| # | Hub / Benchmark | Live Portal | Pure `.md` |
+| :-: | --- | :-: | :-: |
+| H1 | **Top 40 MCP Servers 2026** | [Hub ↗](https://quickrouter.ai/en/hubs/top-mcp-servers-2026) | [`.md`](https://quickrouter.ai/en/hubs/top-mcp-servers-2026.md) |
+| H2 | **Hot AI Agent Skills (`SKILL.md`) 2026** | [Hub ↗](https://quickrouter.ai/en/hubs/hot-ai-agent-skills-2026) | [`.md`](https://quickrouter.ai/en/hubs/hot-ai-agent-skills-2026.md) |
+| H3 | **LLM Benchmarks Encyclopedia (SWE-bench / GPQA / Arena)** | [Hub ↗](https://quickrouter.ai/en/hubs/llm-benchmarks-encyclopedia) | [`.md`](https://quickrouter.ai/en/hubs/llm-benchmarks-encyclopedia.md) |
+| H4 | **LLM & Agent Engineering Glossary** | [Hub ↗](https://quickrouter.ai/en/hubs/llm-agent-glossary) | [`.md`](https://quickrouter.ai/en/hubs/llm-agent-glossary.md) |
+| H5 | **AIGC Image, Video & Audio API Glossary** | [Hub ↗](https://quickrouter.ai/en/hubs/aigc-multimodal-glossary) | [`.md`](https://quickrouter.ai/en/hubs/aigc-multimodal-glossary.md) |
+| H6 | **AI API Error Codes & Troubleshooting (`401`/`429`/`503`/Responses)** | [Hub ↗](https://quickrouter.ai/en/hubs/ai-api-error-troubleshooting) | [`.md`](https://quickrouter.ai/en/hubs/ai-api-error-troubleshooting.md) |
+| G1 | **Code-to-Video Agent Skills: Lemo-Opuscar vs HyperFrames vs Remotion** | [Guide ↗](https://quickrouter.ai/en/blog/code-video-agent-skills-lemo-opuscar-remotion-hyperframes) | [`.md`](https://quickrouter.ai/en/blog/code-video-agent-skills-lemo-opuscar-remotion-hyperframes.md) |
+| G2 | **Claude Opus 5.6 & Sonnet 5.6: 3D WebGPU Coding & Cost Breakdown** | [Guide ↗](https://quickrouter.ai/en/blog/claude-opus-5-6-sonnet-5-6-benchmark-3d-coding-api-guide) | [`.md`](https://quickrouter.ai/en/blog/claude-opus-5-6-sonnet-5-6-benchmark-3d-coding-api-guide.md) |
+| G3 | **Gemini Helium vs Hydrogen vs Neon: Output Token & Latency Math** | [Guide ↗](https://quickrouter.ai/en/blog/gemini-helium-vs-hydrogen-neon-token-savings-api-guide) | [`.md`](https://quickrouter.ai/en/blog/gemini-helium-vs-hydrogen-neon-token-savings-api-guide.md) |
+| G4 | **GPT-6.3 Astra: Long-Horizon Coding & Responses API Guide** | [Guide ↗](https://quickrouter.ai/en/blog/gpt-6-3-astra-benchmark-coding-responses-api-guide) | [`.md`](https://quickrouter.ai/en/blog/gpt-6-3-astra-benchmark-coding-responses-api-guide.md) |
+| G5 | **Seedance 2.6 & 2.6 Flash: Native Audio-Video Sync & Camera Control** | [Guide ↗](https://quickrouter.ai/en/blog/doubao-seedance-2-6-flash-audio-video-api-studio-guide) | [`.md`](https://quickrouter.ai/en/blog/doubao-seedance-2-6-flash-audio-video-api-studio-guide.md) |
+| G6 | **Gemini Nano Banana 3: 4K E-Commerce Product Relighting & Edit API** | [Guide ↗](https://quickrouter.ai/en/blog/gemini-nano-banana-3-4k-product-image-edit-api-guide) | [`.md`](https://quickrouter.ai/en/blog/gemini-nano-banana-3-4k-product-image-edit-api-guide.md) |
+<!-- END:HUBS_2026 -->
